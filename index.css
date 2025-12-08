@@ -1,6 +1,18 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --color-brand-50: #f4f7f6;
+  --color-brand-100: #e3ebe8;
+  --color-brand-500: #648b7d;
+  --color-brand-700: #436055;
+  --color-brand-900: #2d4039;
+
+  --color-accent-500: #d4af37;
+  --color-accent-600: #b59326;
+}
 
 @layer utilities {
   .animate-fade-in {
