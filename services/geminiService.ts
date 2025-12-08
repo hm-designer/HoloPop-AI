@@ -87,10 +87,17 @@ export const generatePopUpProposal = async (
       }
     });
 
-    const text = response.text;
+    let text = response.text;
     if (!text) {
         throw new Error("No response generated");
     }
+    
+    // Clean markdown code blocks if present (e.g. ```json ... ```)
+    text = text.trim();
+    if (text.startsWith('```')) {
+      text = text.replace(/^```(json)?\n?/, '').replace(/\n?```$/, '');
+    }
+    
     proposal = JSON.parse(text) as GeneratedProposal;
 
   } catch (error) {
