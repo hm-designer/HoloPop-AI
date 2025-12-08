@@ -25,7 +25,7 @@ function App() {
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center cursor-pointer" onClick={navigateToHome}>
               <Store className="h-8 w-8 text-brand-700 mr-2" />
-              <span className="font-serif text-xl font-bold tracking-tight text-gray-900">CollectivePop AI</span>
+              <span className="font-serif text-xl font-bold tracking-tight text-gray-900">Collective-Brand Gen</span>
             </div>
             
             <div className="hidden md:flex items-center space-x-8">
@@ -263,7 +263,7 @@ function App() {
                    <div className="space-y-4">
                       <div>
                         <label className="block text-sm font-medium text-gray-700">Work Email</label>
-                        <input type="email" placeholder="name@company.com" className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-500 focus:ring-brand-500 sm:text-sm px-4 py-2 border" />
+                        <input type="email" placeholder="name@company.com" className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-500 focus:border-brand-500 sm:text-sm px-4 py-2 border" />
                       </div>
                       <Button className="w-full justify-center">Get Early Access</Button>
                       <p className="text-xs text-center text-gray-500 mt-4">Free 14-day trial. No credit card required.</p>
@@ -276,9 +276,9 @@ function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
               <div className="flex items-center mb-4 md:mb-0">
                 <Store className="h-6 w-6 text-brand-700 mr-2" />
-                <span className="font-serif font-bold text-gray-900">CollectivePop AI</span>
+                <span className="font-serif font-bold text-gray-900">Collective-Brand Gen</span>
               </div>
-              <p className="text-gray-400 text-sm">© 2024 CollectivePop AI. All rights reserved.</p>
+              <p className="text-gray-400 text-sm">© 2024 Collective-Brand Gen. All rights reserved.</p>
             </div>
           </footer>
         </>

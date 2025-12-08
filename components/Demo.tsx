@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { Sparkles, Loader2, ArrowRight, Layout, Palette, Box, Upload, Image as ImageIcon, ChevronRight } from 'lucide-react';
+import { Sparkles, Loader2, ArrowRight, Layout, Palette, Box, Upload, Image as ImageIcon, ChevronRight, Download } from 'lucide-react';
 import { generatePopUpProposal } from '../services/geminiService';
 import { BrandInput, GeneratedProposal, Holiday } from '../types';
 import { Button } from './Button';
@@ -316,11 +316,21 @@ export const Demo: React.FC = () => {
                {/* Full Width Image Container */}
                <div className="w-full bg-gray-100 relative group min-h-[300px]">
                   {activeConcept.generatedImage ? (
-                    <img 
-                      src={activeConcept.generatedImage} 
-                      alt={activeConcept.conceptName} 
-                      className="w-full h-auto max-h-[650px] object-contain md:object-cover bg-gray-50"
-                    />
+                    <div className="relative group">
+                      <img 
+                        src={activeConcept.generatedImage} 
+                        alt={activeConcept.conceptName} 
+                        className="w-full h-auto max-h-[650px] object-contain md:object-cover bg-gray-50"
+                      />
+                      <a 
+                        href={activeConcept.generatedImage} 
+                        download={`collective-popup-${activeConcept.conceptName.toLowerCase().replace(/\s/g, '-')}.png`}
+                        className="absolute bottom-4 right-4 bg-white/90 hover:bg-white text-gray-800 px-4 py-2 rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition-opacity flex items-center text-sm font-medium"
+                      >
+                        <Download className="w-4 h-4 mr-2" />
+                        Download Visual
+                      </a>
+                    </div>
                   ) : (
                     <div className="h-80 flex items-center justify-center bg-gray-200">
                       <div className="text-center text-gray-500">

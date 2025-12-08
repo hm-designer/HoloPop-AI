@@ -103,7 +103,7 @@ export const generatePopUpProposal = async (
   try {
     const imagePromises = proposal.concepts.map(async (concept, index) => {
       const visualPrompt = `
-        Create a photorealistic, high-end architectural interior photograph of a collective brand pop-up store.
+        Create a photorealistic, high-end architectural interior photograph of a collective brand pop-up store (shared retail space with multiple display zones).
         
         Brand Vibe: ${proposal.analysis.tone} (${proposal.analysis.archetype}).
         Holiday Theme: ${holiday}.
@@ -116,8 +116,9 @@ export const generatePopUpProposal = async (
         - Materials: ${concept.materials.join(', ')}.
         - Decor: ${concept.decorSuggestions.join(', ')}.
         
+        Context: The image should show a cohesive multi-brand environment with distinct product display zones, not just a single shop counter.
         Lighting: Professional architectural lighting, atmospheric, seasonal.
-        Perspective: Eye-level interior shot.
+        Perspective: Eye-level wide shot of the interior.
         Resolution: 4k, highly detailed.
       `;
 
@@ -132,7 +133,7 @@ export const generatePopUpProposal = async (
           },
         });
         imageParts.push({ 
-          text: `Redesign this exact interior space to match the following new collective concept. Keep the room structure but change the furniture, colors, and decor: ${visualPrompt}` 
+          text: `Redesign this exact interior space to match the following new collective concept. Keep the room structure but change the furniture, colors, and decor to create a multi-brand shared retail environment: ${visualPrompt}` 
         });
       } else {
         // Text-to-Image Mode
